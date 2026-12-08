@@ -104,7 +104,7 @@ test('all driver pairing instructions cover every supported app language', () =>
     assertLocalizedObject(instruction, `drivers/${id}/driver.compose.json:zigbee.learnmode.instruction`);
   }
 
-  assert.equal(pairingInstructions, 172, 'Expected every current driver to expose a localized pairing instruction');
+  assert.equal(pairingInstructions, 175, 'Expected every current driver to expose a localized pairing instruction');
 });
 
 test('App Store README exists for every supported app language', () => {
